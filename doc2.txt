@@ -1,0 +1,9 @@
+RESEARCH SUMMARY: Forest Canopy Analysis Using UAV Imagery
+
+This study examines the effectiveness of UAV-based remote sensing for monitoring forest health.
+Over 18 months, we conducted 45 aerial surveys covering 12,000 hectares. Our analysis revealed
+that vegetation coverage declined by 8% in unprotected areas while remaining stable in protected zones.
+
+Key Findings:
+1. UAV surveys are 3x more cost-effective than traditional ground surveys
+2. Early detection of deforestation improved from 30 days to 7 days using real-time UAV monitoring
